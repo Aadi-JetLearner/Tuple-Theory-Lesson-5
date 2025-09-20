@@ -1,0 +1,14 @@
+Apple = (1,True,24,"Goat", "Rhino", 24, 67, "Laptop")
+for i in Apple:
+    print(i)
+print(Apple[2])
+#Apple[2] = 25
+#print(Apple)
+Aadi = ("SM3 8HE", " 61 Wordsworth Drive", "Cheam", "Sutton", "Surrey", "England")
+Address, House_Number, Place, County, Country, Area = Aadi
+print(Address)
+print(Apple[3:6:1])
+Alexa = ("Table", 25, 2.8674312097352, True, ["Red", "Blue", "Green", "Yellow",], Apple)
+print(Alexa[4][1])
+Alexa[4][1] = "Indigo"
+print(Alexa)
